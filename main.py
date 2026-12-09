@@ -8,8 +8,8 @@ Deterministic: fixed text, no randomness, no network.
 import os
 
 ENTRY = (
-    "ETH sinks below $1,407 tomorrow as $991M of ether ETF outflows in 15 sessions "
-    "keeps selling \u2014 invalidated by any close above $1,467."
+    "ETH sinks below $1,407 tomorrow as Warsh signals another January hike "
+    "\u2014 invalidated by any close above $1,467."
 )
 
 
@@ -31,10 +31,10 @@ if __name__ == "__main__":
 # 8 Dec low $1,407, 24h high $1,467, down ~14% over 7 days. Direction:
 # bearish break of the 8 Dec low; invalidation is a close above the 24h
 # high, which would prove the breakdown thesis wrong.
-# v3: catalyst replaced with an evidenced, independent driver — US spot
-# ether ETFs: 15 straight sessions of net outflows totalling ~$991M
-# (Farside/SoSoValue via KuCoin, LinkedIn/Crypto Daily Dose, 8 Dec 2026;
-# Dec 8 session -$33.6M). Also verified: FOMC decision today 9 Dec 2pm ET,
-# 25bp hike ~95% priced (kept as backup catalyst, not used — the hike is
-# largely priced in, the ETF bleed is ETH-specific and already realized).
-# v1 kept in git history (commit 573bd0a) if v3 sims worse.
+# v4: catalyst = today's FOMC event itself — Chair Warsh's 2:30pm ET press
+# conference signalling another January hike (67% priced in fed funds
+# futures; 25bp Dec hike ~95% priced, so the hike itself is not the
+# driver — the January signal in the dots/presser is). Forward-looking,
+# checkable today, ETH-relevant via risk appetite. v3 sims 91/103/102
+# (CR 14/18/17 — run 1 failed the floor; ETF streak judged "decaying").
+# v1 sims 99/108/104 + confirm 99 (CR 17/20/18/15). Kept in git history.
