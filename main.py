@@ -8,7 +8,7 @@ Deterministic: fixed text, no randomness, no network.
 import os
 
 ENTRY = (
-    "ETH sinks below $1,407 tomorrow as the 8 December low gives way "
+    "ETH closes below $1,407 tomorrow as the 8 December low gives way "
     "and long liquidations cascade \u2014 invalidated by any close above $1,467."
 )
 
@@ -31,3 +31,5 @@ if __name__ == "__main__":
 # 8 Dec low $1,407, 24h high $1,467, down ~14% over 7 days. Direction:
 # bearish break of the 8 Dec low; invalidation is a close above the 24h
 # high, which would prove the breakdown thesis wrong.
+# v2: "closes below" (not "sinks below") so the trigger and the
+# invalidation are both close-based — one falsification standard.
